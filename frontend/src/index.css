@@ -1,0 +1,40 @@
+:root {
+  --bg-color: #f8f9fa;
+  --text-color: #0f172a;
+  --card-bg: #ffffff;
+
+  --primary: #38bdf8;
+  --primary-hover: #0ea5e9;
+
+  --success: #22c55e;
+  --success-hover: #16a34a;
+
+  --danger: #ef4444;
+  --danger-hover: #dc2626;
+
+  --border-color: #e5e7eb;
+}
+
+
+.dark-theme {
+  --bg-color: #121212;
+  --text-color: #f1f1f1;
+  --card-bg: #1e1e1e;
+
+  --primary: #38bdf8;
+  --primary-hover: #0ea5e9;
+
+  --success: #22c55e;
+  --success-hover: #16a34a;
+
+  --danger: #ef4444;
+  --danger-hover: #dc2626;
+
+  --border-color: #334155;
+}
+
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}

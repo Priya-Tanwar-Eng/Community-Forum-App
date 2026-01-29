@@ -1,0 +1,71 @@
+.newpost-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg-color);
+  border-radius: 12px;
+}
+
+.newpost-card {
+  width: 100%;
+  max-width: 600px;
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.newpost-card h2 {
+  margin-bottom: 20px;
+  color: var(--text-color);
+}
+
+.newpost-input,
+.newpost-textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+  font-size: 14px;
+}
+
+.newpost-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.newpost-input:focus,
+.newpost-textarea:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56,189,248,0.2);
+}
+
+.newpost-btn {
+  width: 100%;
+  padding: 12px;
+  background: var(--success);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.newpost-btn:hover {
+  background: var(--success-hover);
+}
+
+.newpost-btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.error-text {
+  color: #dc2626;
+  margin-bottom: 10px;
+  text-align: center;
+}
